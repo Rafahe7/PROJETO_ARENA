@@ -29,7 +29,7 @@ public class SistemaRPG {
                     if (classe.equals("Guerreiro") || classe.equals("Arqueiro") || classe.equals("Mago")) {
                         break;
                     }
-                    System.out.println("\nClasse inválida! ---> Observe se digitou corforme exemplo acima e tente outra vez.");
+                    System.out.println("\nClasse inválida! ---> Observe se digitou conforme exemplo acima e tente outra vez.");
                 }
 
                 String nome = "";
