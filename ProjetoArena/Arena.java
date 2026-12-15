@@ -66,7 +66,7 @@ public class Arena {
 
         System.out.println();
         System.out.println(">>>>>>>>BATALHA!!!<<<<<<<<");
-        System.out.println(atacante.getNome() + " causou " + danoBruto + " - " + alvo.getDefesa() + " de dano, totalizando: " + danoFinal
+        System.out.println(atacante.getNome() + " causou " + danoBruto + " - " + alvo.getDefesa() + " de dano no oponente, infligindo o total de: " + danoFinal
                 + " de dano nos pontos de vida de " + alvo.getNome()
                 + "\nVida atual de " + alvo.getNome() + ": " + alvo.getVida());
         System.out.println(">>>>>>>>>>>>><<<<<<<<<<<<<");
@@ -80,6 +80,7 @@ public class Arena {
             }
 
             lugares[ib] = null;
+            System.out.println(">>>>FIM DE BATALHA<<<<");
             System.out.println(alvo.getNome() + " foi derrotado e saiu da arena.");
         }
     }
