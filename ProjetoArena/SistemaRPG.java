@@ -90,7 +90,7 @@ public class SistemaRPG {
 
                 int pos = arena.buscar(nome);
                 if (pos == -1) {
-                    System.out.println("\nPersonagem não foi encontrado.");
+                    System.out.println("\nPersonagem não foi encontrado. Verifique se você digitou corretamente!");
                 } else {
                     System.out.println("\nEncontrado no lugar " + (pos + 1) + ".");
                 }
