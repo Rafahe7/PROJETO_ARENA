@@ -28,7 +28,7 @@ public class SistemaRPG {
                     if (classe.equals("Guerreiro") || classe.equals("Arqueiro") || classe.equals("Mago")) {
                         break;
                     }
-                    System.out.println("\nClasse inválida! ---> Observe se digitou corretamente e tente outra vez.");
+                    System.out.println("\nClasse inválida! ---> Observe se digitou corforme exemplo e tente outra vez.");
                 }
 
                 System.out.println("\nDê um nome ao seu personagem: ");
