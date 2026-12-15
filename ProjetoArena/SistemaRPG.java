@@ -29,7 +29,8 @@ public class SistemaRPG {
                     if (classe.equals("Guerreiro") || classe.equals("Arqueiro") || classe.equals("Mago")) {
                         break;
                     }
-                    System.out.println("\nClasse inválida! ---> Observe se digitou conforme exemplo acima e tente outra vez.");
+                    System.out.println(
+                            "\nClasse inválida! ---> Observe se digitou corforme exemplo acima e tente outra vez.");
                 }
 
                 String nome = "";
@@ -90,7 +91,7 @@ public class SistemaRPG {
                 if (arena.cadastrar(p)) {
                     System.out.println("\nPersonagem Cadastrado no lugar " + (arena.buscar(nome) + 1) + ".");
                 } else {
-                    System.out.println("\nA arena lotada!");
+                    System.out.println("\nA arena está lotada!");
                 }
 
             } else if (opcao == 2) {
