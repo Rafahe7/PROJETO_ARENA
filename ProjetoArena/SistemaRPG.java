@@ -13,6 +13,10 @@ public class SistemaRPG {
             System.out.println("\n== MENU INICIAL ==");
             System.out.println("1 - Cadastrar | 2 - Listar | 3 - Buscar | 4 - Atacar | 5 - Relatório | 0 - Sair");
             System.out.println("\nEscolha uma das opções: ");
+            while (!sc.hasNextInt()) {
+                System.out.println("\nDigite somente números: ");
+                sc.nextLine();
+            }
             opcao = sc.nextInt();
             sc.nextLine();
 
