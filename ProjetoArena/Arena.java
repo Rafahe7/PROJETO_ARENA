@@ -80,7 +80,7 @@ public class Arena {
             }
 
             lugares[ib] = null;
-            System.out.println(">>>>>FIM DE BATALHA<<<<<");
+            System.out.println(">>>>>>FIM DE BATALHA<<<<<<");
             System.out.println(alvo.getNome() + " foi derrotado e saiu da arena.");
         }
     }
